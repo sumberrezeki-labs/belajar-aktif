@@ -14,8 +14,8 @@ keywords = ["ai-agent", "skill", "active-learning", "security", "verification"]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/0xSumberRezeki/belajar-aktif"
-Repository = "https://github.com/0xSumberRezeki/belajar-aktif"
+Homepage = "https://github.com/sumberrezeki-labs/belajar-aktif"
+Repository = "https://github.com/sumberrezeki-labs/belajar-aktif"
 
 [tool.ruff]
 line-length = 88
